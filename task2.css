@@ -1,0 +1,158 @@
+#main{
+    width: 190px;
+    height: 800px;
+    background-color:rgb(1, 160, 181);
+    position: fixed;
+    align-items: center;
+}
+#main1{
+ width: 1500px;
+ height: 400px;
+
+ background-attachment: fixed;
+ position:relative;
+ top:0px;
+ display:flex;
+ left: 190px;
+}
+#h22{
+    position:relative;
+    left: -284px;
+    color: rgb(6, 121, 202); 
+    font-family: sans-serif;
+}
+#img1{
+    width:100;
+    height: auto;
+    
+}
+#img2{
+    width: 350px;
+    height: 300px;
+    position: relative;
+    top:140px;
+    left:210px;  
+
+}
+body{
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+}
+#l1{
+    text-align: center;
+    color: white;
+}
+#main3{
+    width: 1443px;
+    height: 200px;
+    position: relative;
+    top: 0px;
+    left: -452px;
+}
+#main4{
+    width: 100%;
+    height: 200px;
+    position: relative;
+    top: -155px;
+    left: -452px;
+}
+#p1 {
+    position: absolute;
+    left: 655px;
+}
+#about{
+    position: absolute;
+    left: 1047px;
+    top: 185px;
+
+}
+ul{
+    list-style: none;
+}
+a:link{
+    color:aliceblue
+}
+a:hover{
+    color: yellow;
+}
+a{
+    
+    text-decoration: none;
+    font-family: sans-serif;
+    position:absolute;
+    
+}
+#a1{
+    
+    position: absolute;
+    top: 150px;
+    right: 78px;
+}
+#a1:hover{
+    color: yellow;
+}
+#a2{
+    position: absolute;
+    top: 200px;
+    right: 80px;
+}
+#a2:hover{
+    color: yellow;
+}
+#a3{
+    position: absolute;
+    top: 250px;
+    right: 62px;
+}
+#a3:hover{
+    color: yellow;
+}
+#a4{
+    position: absolute;
+    top: 300px;
+    right: 38px;
+}
+#a4:hover{
+    color: yellow;
+}
+#a5{
+    position: absolute;
+    top: 350px;
+    right: 56px;
+}
+#a5:hover{
+    color: yellow;
+}
+#a6{
+    position: absolute;
+    top: 400px;
+    right:68px;
+}
+#a6:hover{
+    color: yellow;
+}
+a:visited{
+    color: aliceblue;
+}
+#pdiv{
+    width: 500px;
+    height: 200px;
+    position: absolute;
+    left: 1035px;
+    right: 0px;
+    top: 240px;
+}
+#gallery{
+    width: 100%;
+    height: 250px;
+    position: absolute;
+    top: 370px;
+    left: -355px;
+}
+.img2{
+    position: relative;
+    left: 863px;
+    top: 250px;
+}
+
