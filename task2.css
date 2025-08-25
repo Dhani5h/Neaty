@@ -67,6 +67,12 @@ body{
     top: 185px;
 
 }
+#b1{
+    background-color: rgb(6, 121, 202); 
+    color: aliceblue;
+    border: 3px solid white;
+    border-radius: 5px;
+}
 ul{
     list-style: none;
 }
